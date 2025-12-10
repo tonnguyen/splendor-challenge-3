@@ -1,0 +1,37 @@
+.section {
+    margin-bottom: 32px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.title {
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--foreground);
+}
+
+.count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--warning-bg);
+    /* Default to warning color as seen in image for 'Needs Attention' */
+    color: var(--warning);
+    font-size: 12px;
+    font-weight: 600;
+    height: 20px;
+    min-width: 20px;
+    padding: 0 6px;
+    border-radius: 9999px;
+}
+
+/* Variant for blue count */
+.countInfo {
+    background-color: var(--info-bg);
+    color: var(--info);
+}

@@ -1,0 +1,57 @@
+.container {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.mainContent {
+    flex: 1;
+    overflow-y: auto;
+    min-width: 0;
+    /* Prevent flex item from overflowing */
+}
+
+.resizer {
+    width: 4px;
+    background-color: transparent;
+    cursor: col-resize;
+    transition: background-color 0.2s;
+    z-index: 10;
+    flex-shrink: 0;
+    position: relative;
+}
+
+.resizer:hover,
+.resizerActive {
+    background-color: var(--primary);
+}
+
+/* Add a visual handle indicator */
+.resizer::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 4px;
+    height: 32px;
+    border-radius: 2px;
+    background-color: var(--border);
+    transition: background-color 0.2s;
+}
+
+.resizer:hover::after,
+.resizerActive::after {
+    background-color: var(--primary);
+}
+
+.sidebar {
+    width: 400px;
+    /* Default width */
+    min-width: 300px;
+    max-width: 800px;
+    flex-shrink: 0;
+    background-color: #fff;
+    height: 100%;
+}
